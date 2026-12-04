@@ -1,0 +1,16 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Run tests after a spec task",
+      "description": "Run the automated test suite after Kiro completes a spec task.",
+      "trigger": "PostTaskExecution",
+      "action": {
+        "type": "command",
+        "command": "npm test"
+      },
+      "timeout": 120,
+      "enabled": true
+    }
+  ]
+}

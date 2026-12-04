@@ -1,0 +1,17 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Typecheck after TypeScript changes",
+      "description": "Run the workspace type check after a TypeScript or TSX file is saved.",
+      "trigger": "PostFileSave",
+      "matcher": "\\.(ts|tsx)$",
+      "action": {
+        "type": "command",
+        "command": "npm run typecheck"
+      },
+      "timeout": 120,
+      "enabled": true
+    }
+  ]
+}

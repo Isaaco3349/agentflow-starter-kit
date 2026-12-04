@@ -1,0 +1,21 @@
+node_modules/
+dist/
+coverage/
+.env
+.env.*
+!.env.example
+.DS_Store
+*.log
+.vite/
+
+# Local tooling and deployment
+.vercel/
+.turbo/
+.idea/
+
+# TypeScript build output
+*.tsbuildinfo
+
+# Private keys and certificates
+*.pem
+*.key
